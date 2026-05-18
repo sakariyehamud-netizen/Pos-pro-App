@@ -1,0 +1,10 @@
+{
+  "name": "POSpro",
+  "description": "Full-stack Mobile POS and Inventory Management System with real-time sync and analytics.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
